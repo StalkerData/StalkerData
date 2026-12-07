@@ -116,8 +116,8 @@ Estudiante de últimos semestres con enfoque en **desarrollo Backend robusto** y
 ### 📊 Métricas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=StalkerData&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8" alt="Estadísticas de GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=StalkerData&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8" alt="Lenguajes más usados" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=StalkerData&show_icons=true&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8" alt="Estadísticas de GitHub" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=StalkerData&layout=compact&theme=tokyonight&hide_border=true&title_color=38bdf8" alt="Lenguajes más usados" height="165" />
 </div>
 
 <p align="center">
