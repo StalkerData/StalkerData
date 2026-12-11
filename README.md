@@ -10,10 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="mailto:marlonduquetorrado@gmail.com">
+  <a href="mailto:stalkerdata95@gmail.com">
     <img src="https://img.shields.io/badge/Contacto-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://marlonduque.pages.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio_Web-marlonduque.pages.dev-161e1a?style=for-the-badge&logo=cloudflarepages&logoColor=4ade80&labelColor=26332c" alt="Portafolio Web" />
+  </a>
 </p>
+
+
 
 ---
 
@@ -34,7 +39,7 @@ Estudiante de últimos semestres con enfoque en **desarrollo Backend robusto** y
     <td width="50%" valign="top">
       <h3 align="center">🏨 SandiStay</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Spring%20Boot%20-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
         <img src="https://img.shields.io/badge/Svelte%205-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
@@ -62,7 +67,7 @@ Estudiante de últimos semestres con enfoque en **desarrollo Backend robusto** y
         <li>Desplegado en producción en la nube.</li>
       </ul>
       <p align="center">
-        <a href="https://investigacionoperaciones.streamlit.app/" target="_blank"><b>🌐 Probar Demo en Vivo →</b></a> • 
+        <a href="https://investigacionoperaciones.streamlit.app/" target="_blank"><b>🌐 Probar Demo en Vivo →</b></a> •
         <a href="https://github.com/StalkerData/Investigacion_Operaciones"><b>📂 Ver Repositorio</b></a>
       </p>
     </td>
