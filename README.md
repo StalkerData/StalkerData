@@ -10,14 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="mailto:stalkerdata95@gmail.com">
+  <a href="mailto:marlonduquetorrado@gmail.com">
     <img src="https://img.shields.io/badge/Contacto-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/marlon-duque-torrado" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://marlonduque.pages.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portafolio_Web-marlonduque.pages.dev-161e1a?style=for-the-badge&logo=cloudflarepages&logoColor=4ade80&labelColor=26332c" alt="Portafolio Web" />
   </a>
 </p>
-
 
 
 ---
